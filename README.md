@@ -59,8 +59,8 @@ ideas that simply didn't fit into my days before.
 
 ## 🚧 Currently building
 
-Two new projects are in progress. **JobPulse** stays private until its MVP, then goes public; **RPG Habit Tracker** is
-built in the open, right in its public repository.
+Three projects are in progress. **JobPulse** stays private until its MVP, then goes public; **RPG Habit Tracker** is
+built in the open, right in its public repository; **DD A11Y Scanner** is a working prototype, private for now.
 
 <table>
   <tr>
@@ -98,6 +98,26 @@ built in the open, right in its public repository.
       </p>
       <img src="https://img.shields.io/badge/status-in_progress-D29922?style=flat-square" alt="Status: in progress"/>
       <a href="https://github.com/DmitryDerkach/rpg-tracker-app"><img src="https://img.shields.io/badge/repo-public-2DA44E?style=flat-square&logo=github" alt="Repository: public"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🔎 DD A11Y Scanner</h3>
+      <p>An accessibility scanner that lives on the phone, right next to the app under test. It reads the
+      accessibility tree, the pixels and what TalkBack actually says, then checks every screen against WCAG 2.2:
+      whole pages by scrolling on its own, one finding per component instead of fifty, HTML reports. Fully offline.
+      The rule it lives by: if a defect cannot be proven, it is marked for a manual check, never reported as a
+      failure.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+        <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+        <img src="https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square&logo=w3c&logoColor=white" alt="WCAG 2.2"/>
+        <img src="https://img.shields.io/badge/TalkBack-3C4043?style=flat-square" alt="TalkBack"/>
+        <img src="https://img.shields.io/badge/ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white" alt="ML Kit OCR"/>
+        <img src="https://img.shields.io/badge/Robolectric-6E7781?style=flat-square" alt="Robolectric"/>
+      </p>
+      <img src="https://img.shields.io/badge/status-working_prototype-D29922?style=flat-square" alt="Status: working prototype"/>
+      <img src="https://img.shields.io/badge/repo-private-6E7781?style=flat-square&logo=github" alt="Repository: private"/>
     </td>
   </tr>
 </table>
@@ -224,8 +244,8 @@ In December 2026 I went back through **every repository since 2021** and brought
     <img src="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/profile-summary-card-output/github/2-most-commit-language.svg" width="42%" alt="Top languages by commit"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DmitryDerkach&theme=github-dark-blue&hide_border=true"/>
-    <img src="https://streak-stats.demolab.com/?user=DmitryDerkach&theme=default&hide_border=true" width="56%" alt="Contribution streak"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DmitryDerkach&locale=en&theme=github-dark-blue&hide_border=true"/>
+    <img src="https://streak-stats.demolab.com/?user=DmitryDerkach&locale=en&theme=default&hide_border=true" width="56%" alt="Contribution streak"/>
   </picture>
 </p>
 <p align="center">
