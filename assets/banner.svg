@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" aria-label="Dmitry Derkach - Full-stack QA Engineer">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient></defs>
+<style>
+text { font-family: Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; white-space: pre; }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+</style>
+<rect x="1" y="1" width="958" height="316" rx="14" fill="url(#bg)" stroke="#30363d"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H945 a14 14 0 0 1 14 14 V40 H1 Z" fill="#21262d"/>
+<circle cx="26" cy="21" r="6" fill="#ff5f57"/><circle cx="46" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+<text x="480" y="26" text-anchor="middle" font-size="13" fill="#8b949e">DmitryDerkach — bash</text>
+<g>
+<text x="28.0" y="78" font-size="17" font-weight="700" fill="#3fb950">$ </text>
+<text x="46.7" y="78" font-size="17" font-weight="400" fill="#e6edf3">./mvnw test -Dtest=AboutMeTest</text>
+</g>
+<g>
+<text x="28.0" y="108" font-size="15" font-weight="700" fill="#79c0ff">[INFO] </text>
+<text x="85.8" y="108" font-size="15" font-weight="400" fill="#8b949e">Running io.github.dmitryderkach.AboutMeTest</text>
+</g>
+<g>
+<text x="28.0" y="150" font-size="16" font-weight="400" fill="#3fb950">  ✔ name()         </text>
+<text x="195.2" y="150" font-size="30" font-weight="700" fill="#ffffff">Dmitry Derkach</text>
+</g>
+<g>
+<text x="28.0" y="182" font-size="16" font-weight="400" fill="#3fb950">  ✔ role()         </text>
+<text x="195.2" y="182" font-size="17" font-weight="600" fill="#e6edf3">Full-stack QA Engineer</text>
+</g>
+<g>
+<text x="28.0" y="210" font-size="16" font-weight="400" fill="#3fb950">  ✔ stack()        </text>
+<text x="195.2" y="210" font-size="16" font-weight="400" fill="#e6edf3">Java · JavaScript / TypeScript · REST Assured · Selenide · Playwright</text>
+</g>
+<g>
+<text x="28.0" y="238" font-size="16" font-weight="400" fill="#3fb950">  ✔ english()      </text>
+<text x="195.2" y="238" font-size="16" font-weight="400" fill="#e6edf3">B2</text>
+</g>
+<g>
+<text x="28.0" y="266" font-size="16" font-weight="400" fill="#3fb950">  ✔ availability() </text>
+<text x="195.2" y="266" font-size="16" font-weight="400" fill="#e6edf3">open to new opportunities — let's talk</text>
+</g>
+<g>
+<text x="28.0" y="300" font-size="15" font-weight="700" fill="#79c0ff">[INFO] </text>
+<text x="85.8" y="300" font-size="15" font-weight="400" fill="#8b949e">Tests run: 5, Failures: 0  </text>
+<text x="308.5" y="300" font-size="15" font-weight="700" fill="#3fb950">BUILD SUCCESS</text>
+</g>
+<rect class="cursor" x="421.8" y="286" width="9" height="17" fill="#3fb950"/>
+</svg>

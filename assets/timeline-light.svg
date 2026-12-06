@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-label="Timeline of public projects, 2021-2026">
+<defs><linearGradient id="axis" gradientUnits="userSpaceOnUse" x1="16" x2="944" y1="0" y2="0">
+<stop offset="0.172" stop-color="#bc4c00"/>
+<stop offset="0.372" stop-color="#8250df"/>
+<stop offset="0.641" stop-color="#bf3989"/>
+<stop offset="0.845" stop-color="#1a7f37"/>
+</linearGradient></defs>
+<style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .year { font-size: 20px; font-weight: 700; } .item { font-size: 12.5px; fill: #1f2328; } .month { font-size: 11.5px; font-weight: 700; } .gap { font-size: 12px; fill: #59636e; }</style>
+<path d="M16 282 H944" stroke="url(#axis)" stroke-width="4" stroke-linecap="round" fill="none"/>
+<line x1="176" y1="282" x2="176" y2="252" stroke="#bc4c00" stroke-width="2"/>
+<rect x="16" y="44" width="320" height="208" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="16" y="44" width="4" height="208" rx="2" fill="#bc4c00"/>
+<text x="32" y="68" class="year" fill="#bc4c00">2021</text>
+<text x="32" y="92" class="month" fill="#bc4c00">May</text>
+<text x="66" y="92" class="item">Java Core</text>
+<text x="32" y="110" class="month" fill="#bc4c00">Aug</text>
+<text x="66" y="110" class="item">Java SE · console apps</text>
+<text x="32" y="128" class="month" fill="#bc4c00">Oct</text>
+<text x="66" y="128" class="item">SQL · PostgreSQL</text>
+<text x="32" y="146" class="month" fill="#bc4c00">Oct</text>
+<text x="66" y="146" class="item">JDBC · connection pool · DAO</text>
+<text x="32" y="164" class="month" fill="#bc4c00">Nov</text>
+<text x="66" y="164" class="item">HTTP · sockets · Servlets</text>
+<text x="32" y="182" class="month" fill="#bc4c00">Nov</text>
+<text x="66" y="182" class="item">Servlets + JSP / JSTL</text>
+<text x="32" y="200" class="month" fill="#bc4c00">Nov</text>
+<text x="66" y="200" class="item">Filters · sessions · i18n</text>
+<text x="32" y="218" class="month" fill="#bc4c00">Dec</text>
+<text x="66" y="218" class="item">Maven multi-module · release</text>
+<text x="32" y="236" class="month" fill="#bc4c00">Dec</text>
+<text x="66" y="236" class="item">XSD · DOM / SAX / StAX · log4j2</text>
+<circle cx="176" cy="282" r="8" fill="#f6f8fa" stroke="#bc4c00" stroke-width="4"/>
+<line x1="361" y1="282" x2="361" y2="312" stroke="#8250df" stroke-width="2"/>
+<rect x="236" y="312" width="250" height="82" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="236" y="312" width="4" height="82" rx="2" fill="#8250df"/>
+<text x="252" y="336" class="year" fill="#8250df">2022</text>
+<text x="252" y="360" class="month" fill="#8250df">Apr</text>
+<text x="286" y="360" class="item">Hibernate ORM</text>
+<text x="252" y="378" class="month" fill="#8250df">Dec</text>
+<text x="286" y="378" class="item">Spring Core · Spring Data JPA</text>
+<circle cx="361" cy="282" r="8" fill="#f6f8fa" stroke="#8250df" stroke-width="4"/>
+<line x1="611" y1="282" x2="611" y2="312" stroke="#bf3989" stroke-width="2"/>
+<rect x="506" y="312" width="210" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="506" y="312" width="4" height="64" rx="2" fill="#bf3989"/>
+<text x="522" y="336" class="year" fill="#bf3989">2023</text>
+<text x="522" y="360" class="month" fill="#bf3989">Feb</text>
+<text x="556" y="360" class="item">Java OOP · console UI</text>
+<circle cx="611" cy="282" r="8" fill="#f6f8fa" stroke="#bf3989" stroke-width="4"/>
+<line x1="800" y1="282" x2="800" y2="252" stroke="#1a7f37" stroke-width="2"/>
+<rect x="600" y="152" width="344" height="100" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="600" y="152" width="4" height="100" rx="2" fill="#1a7f37"/>
+<text x="616" y="176" class="year" fill="#1a7f37">2026</text>
+<text x="616" y="200" class="month" fill="#1a7f37">Jan</text>
+<text x="650" y="200" class="item">Spring MVC · REST Assured · Selenide</text>
+<text x="616" y="218" class="month" fill="#1a7f37">Mar</text>
+<text x="650" y="218" class="item">JavaScript → TypeScript</text>
+<text x="616" y="236" class="month" fill="#1a7f37">Dec</text>
+<text x="650" y="236" class="item">Tests · CI · Pages for every repo</text>
+<circle cx="800" cy="282" r="8" fill="#f6f8fa" stroke="#1a7f37" stroke-width="4"/>
+</svg>
