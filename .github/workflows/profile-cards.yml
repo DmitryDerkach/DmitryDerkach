@@ -40,7 +40,8 @@ jobs:
 
       - name: Collect images
         run: |
-          mkdir -p dist
+          # the snake action runs in Docker as root, so dist/ belongs to root
+          sudo chown -R "$(id -u):$(id -g)" dist
           cp -r profile-summary-card-output dist/
           ls -R dist
 
