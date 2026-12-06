@@ -57,6 +57,51 @@ ideas that simply didn't fit into my days before.
 
 </details>
 
+## 🚧 Currently building
+
+Two new projects are in progress. **JobPulse** stays private until its MVP, then goes public; **RPG Habit Tracker** is
+built in the open, right in its public repository.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 JobPulse</h3>
+      <p>Job search that does the boring part for you: collects vacancies from many countries, scores each one
+      against your CV (0–100, with <i>why</i>), shows the job market in numbers — top skills, salaries, the skills
+      your CV is missing — and pings you in Telegram. Web app and Android app on one backend.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+        <img src="https://img.shields.io/badge/REST_Assured-5A9E3A?style=flat-square" alt="REST Assured"/>
+        <img src="https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white" alt="Appium"/>
+      </p>
+      <img src="https://img.shields.io/badge/status-in_progress-D29922?style=flat-square" alt="Status: in progress"/>
+      <img src="https://img.shields.io/badge/repo-private_until_MVP-6E7781?style=flat-square&logo=github" alt="Repository: private until MVP"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 RPG Habit Tracker</h3>
+      <p>My <a href="https://github.com/DmitryDerkach/rpg-tracker-app">rpg-tracker-app</a> grows up: habits, dailies,
+      to-dos and rewards with XP, HP and gold — turned into a full-stack TypeScript app with its own backend and a
+      React PWA that works offline. End-to-end tests run against the whole stack on every push.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/%F0%9F%8E%AD_Playwright-2EAD33?style=flat-square" alt="Playwright"/>
+      </p>
+      <img src="https://img.shields.io/badge/status-in_progress-D29922?style=flat-square" alt="Status: in progress"/>
+      <a href="https://github.com/DmitryDerkach/rpg-tracker-app"><img src="https://img.shields.io/badge/repo-public-2DA44E?style=flat-square&logo=github" alt="Repository: public"/></a>
+    </td>
+  </tr>
+</table>
+
 ## 🔍 Under the hood
 
 Most of my old projects got an interactive page that shows **what really happens inside** — real HTTP bytes, the SQL that
