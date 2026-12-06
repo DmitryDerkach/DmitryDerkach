@@ -21,27 +21,21 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # PROFILE_STATS_TOKEN: the owner's read-only fine-grained token, so "Top languages by commit"
+      # also counts private repositories (the card shows language names only, never repository names).
+      # The repository's own GITHUB_TOKEN sees public repositories only.
       - name: Summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           TIME_ZONE: Europe/Minsk
           AUTO_PUSH: false
 
-      - name: Snake
-        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
       - name: Collect images
         run: |
-          # the snake action runs in Docker as root, so dist/ belongs to root
-          sudo chown -R "$(id -u):$(id -g)" dist
+          mkdir -p dist
           cp -r profile-summary-card-output dist/
           ls -R dist
 

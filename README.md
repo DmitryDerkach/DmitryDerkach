@@ -248,9 +248,3 @@ In December 2026 I went back through **every repository since 2021** and brought
     <img src="https://streak-stats.demolab.com/?user=DmitryDerkach&locale=en&theme=default&hide_border=true" width="56%" alt="Contribution streak"/>
   </picture>
 </p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph"/>
-  </picture>
-</p>
