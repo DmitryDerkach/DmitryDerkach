@@ -21,9 +21,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      # PROFILE_STATS_TOKEN: the owner's read-only fine-grained token, so "Top languages by commit"
-      # also counts private repositories (the card shows language names only, never repository names).
-      # The repository's own GITHUB_TOKEN sees public repositories only.
+      # PROFILE_STATS_TOKEN: the owner's read-only fine-grained token, so "Top languages by repo"
+      # (1-repos-per-language, the card in the README) also counts private repositories - language
+      # names only, never repository names. The repository's own GITHUB_TOKEN sees public ones only.
+      # "By commit" cannot include them with any token: GitHub's API reports commits in private
+      # repositories only as an anonymous count, without the repository or its language.
       - name: Summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
         env:

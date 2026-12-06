@@ -240,8 +240,8 @@ In December 2026 I went back through **every repository since 2021** and brought
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
-    <img src="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/profile-summary-card-output/github/2-most-commit-language.svg" width="42%" alt="Top languages by commit"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+    <img src="https://raw.githubusercontent.com/DmitryDerkach/DmitryDerkach/output/profile-summary-card-output/github/1-repos-per-language.svg" width="42%" alt="Top languages by repository"/>
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DmitryDerkach&locale=en&theme=github-dark-blue&hide_border=true"/>
