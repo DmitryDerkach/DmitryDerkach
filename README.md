@@ -27,7 +27,7 @@ new working opportunities.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"/>
-    <img src="assets/timeline-light.svg" width="100%" alt="Timeline: 2021 Java, SQL, JDBC, servlets, Maven, XML; 2022 Hibernate, Spring; 2023 Java OOP; 2026 Spring MVC with REST Assured and Selenide, TypeScript, tests and CI for every repo"/>
+    <img src="assets/timeline-light.svg" width="100%" alt="Timeline: 2021 Java, SQL, JDBC, XML, servlets, JSP, filters, Maven; 2022 threads and design patterns, collections and streams, an EPAM pharmacy, Hibernate, Spring; 2023 Spring Data JPA; 2024 Java basics, regex, reflection, JUnit 5; 2026 Spring MVC with REST Assured and Selenide, TypeScript, old work restored with its history, tests and CI for every repo"/>
   </picture>
 </p>
 
@@ -100,8 +100,12 @@ built in the open, right in its public repository; **DD A11Y Scanner** is a work
       <a href="https://github.com/DmitryDerkach/rpg-tracker-app"><img src="https://img.shields.io/badge/repo-public-2DA44E?style=flat-square&logo=github" alt="Repository: public"/></a>
     </td>
   </tr>
+</table>
+
+<!-- a table of its own: GitHub paints every second table row grey, and this card must look like the two above -->
+<table>
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h3>🔎 DD A11Y Scanner</h3>
       <p>An accessibility scanner that lives on the phone, right next to the app under test. It reads the
       accessibility tree, the pixels and what TalkBack actually says, then checks every screen against WCAG 2.2:
