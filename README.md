@@ -22,12 +22,15 @@ automated. The backend part still pays off every day: when a test fails, I can r
 Outside of code, I'm open-minded and easy to talk to — always happy to have a conversation, swap ideas, or discuss
 new working opportunities.
 
+If you'd like to see more of my human side, welcome to my [personal landing](https://me.qatest.lol:8443/), where I
+talk about myself and my hobbies.
+
 ## 🧭 Journey 2021 → 2026
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"/>
-    <img src="assets/timeline-light.svg" width="100%" alt="Timeline: 2021 Java, SQL, JDBC, XML, servlets, JSP, filters, Maven; 2022 threads and design patterns, collections and streams, an EPAM pharmacy, Hibernate, Spring; 2023 Spring Data JPA; 2024 Java basics, regex, reflection, JUnit 5; 2026 Spring MVC with REST Assured and Selenide, TypeScript, old work restored with its history, tests and CI for every repo"/>
+    <img src="assets/timeline-light.svg" width="100%" alt="Timeline: 2021 Java, SQL, JDBC, XML, servlets, JSP, filters, Maven; 2022 threads and design patterns, collections and streams, an EPAM pharmacy, Hibernate, Spring; 2023 Spring Data JPA; 2024 Java basics, regex, reflection, JUnit 5; 2026 Spring MVC with REST Assured and Selenide, TypeScript, old work restored with its history, tests and CI for every repo, a personal landing with its own Node.js server on my own VPS"/>
   </picture>
 </p>
 
